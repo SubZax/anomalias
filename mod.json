@@ -1,0 +1,66 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "tunombre.anomalias",
+	"name": "Anomalias",
+	"version": "1.0.0",
+	"developer": "TuNombre",
+	"description": "Los niveles principales aparecen corruptos: encuentra la parte original o pierde.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activado",
+			"description": "Mete anomalias en los niveles principales (de Stereo Madness a Dash). Se aplica al volver a entrar al nivel.",
+			"default": true
+		},
+		"game-title": {
+			"type": "title",
+			"name": "Partida"
+		},
+		"anomalies": {
+			"type": "int",
+			"name": "Anomalias por nivel",
+			"description": "Cuantas zonas corruptas aparecen en cada intento.",
+			"default": 7,
+			"min": 1,
+			"max": 12,
+			"control": { "slider": true, "arrows": true }
+		},
+		"cards": {
+			"type": "int",
+			"name": "Opciones por anomalia",
+			"description": "Cuantas versiones se muestran. Solo una es la original.",
+			"default": 3,
+			"min": 2,
+			"max": 4,
+			"control": { "slider": true, "arrows": true }
+		},
+		"time": {
+			"type": "int",
+			"name": "Segundos para elegir",
+			"default": 10,
+			"min": 3,
+			"max": 30,
+			"control": { "slider": true, "arrows": true }
+		},
+		"subtlety": {
+			"type": "string",
+			"name": "Dificultad",
+			"description": "En <cg>Facil</c> las versiones falsas tienen varios cambios. En <cr>Dificil</c> solo cambia un detalle. Se aplica al volver a entrar al nivel.",
+			"default": "Normal",
+			"one-of": ["Facil", "Normal", "Dificil"]
+		},
+		"safe-title": {
+			"type": "title",
+			"name": "Seguridad"
+		},
+		"safe-mode": {
+			"type": "bool",
+			"name": "Modo seguro",
+			"description": "No guarda porcentajes, monedas ni niveles completados mientras juegas con anomalias.",
+			"default": true
+		}
+	}
+}
